@@ -1,0 +1,2079 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "skills": [
+    {
+      "name": "bot-rocketbot",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "fecd570ca29d8d4195bf5a9f5210b357ccd485b1e8a5a8b3df5d8e5c07714bf4"
+        }
+      ]
+    },
+    {
+      "name": "ia-mcp-componentes-reutilizaveis",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a9623d11f5147d648fd8c276e93354b51b68c46bcdede6b590d46eb5a1e19fca"
+        }
+      ]
+    },
+    {
+      "name": "ia-mcp-diagnostico-erros",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "eaeb3d438b455c0975ab2576677cea5c917f2bc0f165ce0f9624dc6cce29f030"
+        }
+      ]
+    },
+    {
+      "name": "ia-mcp-gerar-fluxos",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "02b0db5d41f83a44c2693da927cbaf3ee036b796ca53c9e70ce6b2bc39b3ec1a"
+        }
+      ]
+    },
+    {
+      "name": "ia-mcp-gerar-testes",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "4cc3d5b55bb561ab8053b1d5ec6be554a3dad43af462413222273e4f2826bc19"
+        }
+      ]
+    },
+    {
+      "name": "ia-mcp-revisao-automacoes",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f6a5c69a6251693fbca03cf15c6cb6f738d54f2b03fbc8b3f22e606ae8f0c2f9"
+        }
+      ]
+    },
+    {
+      "name": "lgpd-brasil-policy-operacional",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "35706158b7ce5519e58c5cbe05790c957f4c9cc4decdba85c1504e81dd2aed2e"
+        }
+      ]
+    },
+    {
+      "name": "lgpd-compliance",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "583123bc0f5b6316aadc7c842f2db8411e23322c1168799c71044275c3cf4cec"
+        }
+      ]
+    },
+    {
+      "name": "mcp-nexus-validacao",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "4e037c679abc2d424e66cb357cce67e26bc1e70bcf7e89f4b7cdd5cdae65063c"
+        }
+      ]
+    },
+    {
+      "name": "mcp-rocketbot-validacao",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d6b96a36b7368dec7f71b645b18a5f91b991b780f109ac15ac5fa6ac29caee19"
+        }
+      ]
+    },
+    {
+      "name": "mcp-saturn-validacao",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ba206a8c8513a7e1ec9d0b449fc8fb63c3ebf0a5aeedbcd57485ee238b625bc5"
+        }
+      ]
+    },
+    {
+      "name": "nexus-rocketbot",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5d62c785499633bdb2b7043f2c3fff45e63482cabf2f51ae97e168f386218f27"
+        }
+      ]
+    },
+    {
+      "name": "performance-e-escalabilidade",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "51aec361ec330ba5ce23f12eba9d0adf179d9fde62ecacaa3bea0f54c53cb26e"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-2captcha",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "292f249cac2bcea0acee9b06615a25a67ad899d90f54cefa11412234991eb880"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-abbyy-vantage",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "7ebfdeb1ad1900e9738f4a024699deddc80b670caf4d48480df805b77a8bed4a"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-acceptalert",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "dcdad5d78e298ce284bb04a12c50ced0bcb43faf33b8d029d53d2e79443d4fe6"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-access",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "91f393a325c1cc94b0fcdf916ecce17d1c3bfaa03524cfcd8c1d3d4ab94b58a6"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-adobeillustrator",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "30b0585dd3fadfbb0203599d4db08cbcc6a1401b97e91ebada4abf32f22ff2ae"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-advancedexcel",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "1456ded633e29780cac3c51fd2439555896e48e2014ba83ff727ed5690012a03"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-advancedxlsx",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "9ecd8a45dedf0bd07dcb31497b61071d204c06e248952cdef242423033bf924d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-aistudio",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "38d2703acadfb07b629d2e94774ab822a24f85947451ca36f5bab312d8a117a5"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-android",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8ea6665c670eaf56e33077a66ac9387fa9bd244f28f414b14c3bb050e2755c01"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-anticaptcha",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "3413f55baa57cc6e013005ef21cfb4798f71177457478d1d4633bda8e5ec17c3"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-appium",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "480d2b7e3f7caea32c87427dbb914c6d128385fd0525a48b1fd7c369d993143c"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-arraywork",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f3c4464d2b56debe926d884b9a159584de7c02996bb9c3401277221703052795"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-assets-noc",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "67898eea27ea7dcd4eb05916092bb282b04bdeca1dd2e518a0eee0321f4b40c2"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-authenticator",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a9e9275a81240049a9ce0244ffdeb4b0f604eed85185c97c4eb77e657f494bff"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-autogui",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8646e2626c57b9d7a87bd60f81eca4c070498e11c34f708ec6e264464f01a8f7"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-aws-kms",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b62dfbe0d7a743861b7210429b2b66f26037898fce15e3788bccc54ed5d5bd04"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-aws-s3",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "32a681dbc9ff81f317a38adab8925f93548ed5bf38b555cbb7f8f448ec10ec75"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-azurekeyvault",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "585b66c9e2c9288029f374fec38f3e3ba6cbcea29d39239d9eeda25b2689dd1d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-base64converter",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d9b4bba7b6ae25dfd81cc281da860106d4ca23426be20dd36c5fc65f313d307d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-bigquery",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "067116a90d1de43d5c950d5ffc628d04c46545416a007fc3fbeee32d68546513"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-browser-automation",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "3fd278133e6e1153f1d051900e0d82aedfde7f6924f358e329e3416c24a9cd9c"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-builder-boas-praticas",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "2ad55aa0bc2a7428e74b0f69b6246c84312ea07202dd3f0c9fef56b0da6e64ee"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-changepath",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a204e3ee665fa35d6d057320388f77d95e71b2f2f2ac37a426856d0cc04b8ee4"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-checkprocess",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "915502a04c712b95df461a14332591c5073347f3f7f3529a0ca1bb9849b51f14"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-chrome-undetected",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "9f605aba2588275e604e26ebd92ae645b95e59dde621adc5c80d0744241aefd8"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-claudeai",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "79d41a377addd193c86b603db5910caed5e169bbd59f913cb0316d3c75899dd0"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-clientify",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "2d83cdb119771a5807233c96246eb301c6dba575607c822c896a7321e6783afd"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-clipboard",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e10fd24a92ef26ec37c618e72d28a393909322268d709529aa23bfa92dbc9689"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-cloudshore",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ff86460aa3ce436c9d583da490739fd729c215ca423d843dc0a90f781a0b90f3"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-cloudstorage",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ea24e0454289438de76851127b1b59605fb11683af41a650ed760e42d914f285"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-cloudwatch",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "eff5a65b1c82769e74dd185c59a8addd9acb66ef000d42daf9fefdaa8cc39947"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-controlini",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "7dcb9f4ecc0271446b5cf1acb3b90be4e81522b4b40bab1b06c7f114f781423f"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-convertpdftable",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "3ab8b1f70e409c3d1b03b976b09de9e84b92d7f7181de49e1f00711636ecd23f"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-credentials",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6fe8fe3db9f0109c5aca51bef7b0a760a2e717feb35bb37e0716b6481966738d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-csv",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "bebacd21b5aa0102d063e7a18637fb4d57ed28f2b7f7b5ed5fa34c4b7596d569"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-cubeexcel",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ec31a3d9bfc6574c9de956f4537e852aaaabddd29792a31333c45800f3d5ca4d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-cyberark",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "7a009cfd79dd86ede9158747af6fe748e1437abba41b451d5849be11d9e8f757"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-deepseekai",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f813515477d997d6602dff86537cb0a4dccfc56f9ca13c44ba9f04b65a1b02d7"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-desktoprecorder",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "0e964cd9b5f0a8df2aef1788ef0fb813b2637d591e3df9fadcc7fd12765e2334"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-dev-planning",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "37d5356be39036f2f8d8e09f198e77a26f049cd4310c020005cdb04deeb6a293"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-dialog",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "074d98077ce8eba7c1166a6b53f658d26382f9be8094a5c79cdd5580348ce259"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-dll-reader",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "330c52292fcc87537d126580dcf367edff9bf06f89199cbae24b477d3354ad81"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-doc",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6ee9b5b153f5eafd91f5b2269da8f47227196296387420713fe849082b89f407"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-docreader",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8e57d73f8e18caf13a5baf3ee365f16965401bfb9cb3c8de6ae650036c77eb8c"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-download",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "cbdcb7ff273b3008549a233157e712932da411ef3cf5f7ac0faef6044f13a496"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-downloaded-file",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c130195b33b3209df8bb9b10990d47871251e159dab11a5705e7e77ba433e76c"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-downloadwait",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ee117b3fd8a79502f8ace112915695630cb6c52dd0daec46d351656787cbf4c1"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-email-advanced",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6731859f716d54f400471ad3cc673bb50f64a297e40a6f3002f228c8b2386ac7"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-emailgpt",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f0ba3c6581d4102a3585c625a337a6f9b919e7c79d8e59d582e9974214ac5b50"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-encriptador",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ae6d37793dfc138a4a4dfe39f38d7afa6c943a56cff63603613335e67b3ea527"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-excelonline",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "864c178bb682ff12b58454214b7dd30d70f768694ca8640d69a6662bc3f86cdc"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-exchange",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "00e1ca9fab007a5c924dd62225c90f0e797fd42d850be92f91e1f1eb395d8218"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-face-recognition",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ac208878742f7e131995f4c30d6732810546f7ec54d060d20310f776cb3a7e39"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-fechas",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "53e3f75ca7962f17e46c0cf468d0a3e17fb4debf1ad185f24b356f3eeb421695"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-feriados",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a78e2b64f417a26046c49070675fc15431a245a79e68dce18e1a6f7c80e2fa2d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-feriadoschile",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d3a23ca067766704cee6facaf965d25f85ae5422f02ea01bd3fa211f1360bd8d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-files",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f98286cb796976cf22974fb8838fa796a3e933bb638fb640e068b401a14c41d7"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-filestack",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b7c769a6cf4f35434c4c5186fe588908c263b320e5a7dadd92b32b790bc8ae79"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-fintoc",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "2471a96cf26ad0aacaaf6ea9345df953765de11864fc8caeb12f383b80945011"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-firebird",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "66024cc104b13827d6fbda461012a53e10879d91ef263cbe1d50f22fed8da64e"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-ftp",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8e1c278d57746ee02226f92dcdeb44794e88cb21fcbc0b9268b0cf42ff7fdbdd"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-gdrive",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "bff85cf3cf26d8187a3ac6dc2f7e833837236413997519845f285f460f486956"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-gemini",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6f885ab0692c127c16c37d6b920f01ead4740aa658ed3d9d9339ef65c6ff2223"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-genesyscloud",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6c0af7489da325dff1a0b7186aef9146507a2a85927394502d7cf36b29f23f2c"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-getproxy",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f0deca0a12d32ab46c498383d6ed546f35454d5ea952cd7cfd46836523f18a39"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-gmail",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "54a78355ae1988a2474125ef8ead5af1986fc913ffbda1060aae3e43b3341a82"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-gmail-suite",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "026c4f729e5f662d528e719d7bd862650cd59d9466060b911e5eb8bd702f47cc"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-google-spreadsheets",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d365ca98700ceb84d77f75470c52cb7645ebd7fb5ff04369dddeda15e10a2738"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-googleadmin",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d6f162298d2e35b7800641760bb65ce4ff24fb2022c94749dc28e3831dfa124b"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-googlecalendar",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "be60623707b3fcd1928523a292b7f52b87f09b0ff04498ac0d59fd2fed41b730"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-googleckms",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8a6f1abdd5b710ca9fe6f9c8c7e3e4d58665fbf9fd2c102c5fa12703e1d4eb61"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-googledocs",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "2b534dc97634124a59f1b0029b07dc1cea46cba95faf779beab74a19d77ad74f"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-googleforms",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "89a266ec6d6f992e4075640c95d0960187d9bc494ad84cdb051a7ea01293ac6c"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-googleslides",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "659671e555cc320117fbb07a4af4984c2ccfcfb78027a0e26d790b8d7ae0d9c7"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-groqai",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "52f473c342330cab3ee39784a73fec83be7030ccc3673f08b68d1d349a3509e7"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-hashencodingutils",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "285ece127392c7e165e745b898119a75d6c17e761c87f7a51ae604fead46a0be"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-hashicorpvault",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "90b0f20fc308c0168821bce8af84ebcdbad2b5dde12704bc5e1e296a09b7467d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-html",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b446e33e02cff9b8ee98905e3845710b457e772bd3c2b2e1dba220e5bd3635a8"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-ikdata",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f5f7a8937eaf4a8d6d131993d5387727d9b97018a4670eeaa1757fc089e7ae6f"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-imagework",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "492cd50f523e26aa4665c31800297277fec13c82f42c44b6262b57187f08b343"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-imgbase64",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "753c435547cbe88b28b127dab5c07aed4855d56f819ca956901ab8a17747f60a"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-input",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f7bec8cace2ebb6ed05791aefb28ff13a3b8777704d7f5c1f626cda9713edb31"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-inputform",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "28c531bb8eaa66d6a8ebd835f65f0cd5d608fcc8b55390d1dab61402f0b0f200"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-invofox",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e0ab6fffdb50155908116e36d194537a48d0c72cdf56376b13adc97a8030121e"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-javaappcontrol",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "7238b2b0676b4e339d5542034ba671a6e7aa445d3290ecb3b25ac8a6cf15c5b3"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-javarecorder",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "13bc9ee357454c3950d21324aa497cc825aab2f0df35da594fea9f6b56a2eca2"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-jira",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c2fa0b3565b8b9390c97c6aa2312d5a98449caefb9f01bee8abbd7e7d7d820dc"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-keyboard",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d73a7d24c1c93cb07b0b75bfd34196f9257c761080a5e1e4e8ebfe24f438a026"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-killapp",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ad224fd2a2d88b093ba3894649ff029ee981910766e0822ff902aa2e296782f4"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-killprocess",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e23d41c71778cf04595ebab68a5bbff266718d3777b7c19903e60de731a73f92"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-labsmobile",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "bc8a67ff18db236cef3b8dde18063d4baa17db44f5479d84f31462194da6bd1b"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-licenseplaterecognition",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "14374ee6aff4741966a1b465f12be3ba83660cb09eac0dfd90613509fe56c569"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-mbox",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "29cc6d17f3788deb4271b91d0da43ca4c27be5271f418fab2e8329a9ff082feb"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-mercadolibre",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "dc856b76a893149504c4c80b06e921bb5831a617d340912bb99b97165b024938"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-mercadopago",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "2ef7241daf159d412bfb87f9eda08e2c789e894f2ec2d9048ab82284f6b5b45f"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-microsoftteams",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6808a132507e8c76920aa3a82bb7fe62ff1a3b1de60e4135f2cb538a71d05923"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-microsoftword",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "1c6e626b270a6e4b12495d3e3933da38f2b3ccbce391d7ae0972a701dfd2e055"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-mistralai",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "98a88af554240e0f64ac3a575530de736e4187892c496d89151f819c32f743d3"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-module-dev",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "47f24a879df9ee0723cda237a6cb5f8743974a1c73696e1ff0d4f999e941147b"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-mongodb",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ec31a978f7fbe0221dd97cd9ca05a747491a1c3e5bda513d6c1ef47db574173d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-movefiles",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "188be65b44c9b0119c09359b31a77aa0c337aa09b527a355b6735b4d35a6b50b"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-ms-activedirectory",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e6a8ea100f042a1a6fc75616b26fc0436e1a9e23efd6d278b076b48898d8db71"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-mysql",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "13d80818b6ec49b753d7b79a798ff73d4eba30da963d518736883e7e469f7662"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-connect",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "71380343993d85f5a45c9c3b8701f9f6c2722605905e1b0e4d8e82ad377e6d71"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-dashboard",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "cb488e42a213d1a590fb316502835d92d6afb53c00187bad0055dcd578927808"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-datatransform",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "107ca8055d2f748e0f9802295dedd3ddc7e0e71b0d91e2d228808a09a5aa4d1f"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-db",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "abcfcd51b378e5fb3c58eec4157f5fd7606055bb9facf30ea69362337e580044"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-desktop",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8b2962189ad5711821f4af6120a3e454bb9c5cd7915caf6a8db12e6343aad22a"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-email",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "2b5268e86d0fd42f2252337ff938ee8e81e5f0097415609b071f3895d6ce5050"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-excel",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f7fdadb6bf41b6455c68b6de2912e5698ad3fc33babeadaa5d721eb5fd9e8625"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-file",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "719b3f44b16e6951979e914e3c70e450172eb6842b6d71d9543d4fc44e30ceae"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-frameworks",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "dbf20d3f528916f307c8b3ffc7d3dd545671a95bac0503acf3f60e8043ed3dd3"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-logic",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "7c6d9cc69576ede33c332ab84e0573b67917ef5f2d8e52167d8091585ea56ece"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-pdf",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "2a31531fa8aa51c4c77abc349df5a22848c217e205f923c84d20cfcda2e27878"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-scripts",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "4a51e1d0f8cdea830ab80a6974028b789ded0434c6685518c66e18a2eeffa9ff"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-system",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "301df4978052fd51d9677d0b2ce92563d97c0fea5d8e0582f2e47a65c887abf4"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-virtual",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f2be1e8ab390102f7b0cc252677a7f4d5997a38dde2559727a3d5e67f9aaef55"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-web",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5a06d7bb3f91b677c0638579f46c2998a1e7fb1f48878e0f5179506c323b6c53"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-windows",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c9df97725ce25dbc7ba889be27a43b0a2f59a7d72202603c63790c9587f2a83d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-native-xlsx",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "70eecbc729c02fc5ee719cba7987c5889b64cc22877286f12e911ae208ea4aec"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-nexmo",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ec3bb6a2c3fd8ce97b0ebacc1a9986bf917f5bf929d073d805ba88a70a6a2ef1"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-number2words",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b4858c78c1f66b24f7894e7dc83154b8d622457aba295dc3449d86747bba57ac"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-numeroaliteral",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b3607b23486a206705c342deb8c6ba097cfa9444d4c66916f54bbb95857c52a4"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-o365",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ed4214dada7f8fe009a4bf1f8a545c1c9fd24e6d2c399176890efa8b84fe945d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-ocr-abbyy",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "60377d3256b1b3e779f1b2d2466f28d0cfdbb7461fbed2bf0a3f1cc3c46d1713"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-ocr-aws",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "16a062920cd10126f78fe9d0e6a546efef600c6ee0a406bb080cdc00f48989ee"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-ocr-azure",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5cc9281f2a0b9d30888083d995add8a358c34d648aac72571c100c9d34a6a93c"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-ocr-google",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "25bf4968f6a6c872903e585cb4ce576a96ffa0132a35f3c1b2eb4bf04c984ec0"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-ocr-tesseract",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d7862726df0bb2394d6662ea1986c9a30d42b112a33d3c71e40f7cf5e9bbee38"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-ocrspace",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "0e052515f80a60aabbb16c63a873246219e87a900a39bcba9ab2d4c6eb0112f8"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-odbc",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "0ca410960af7f413859154048b92c6bacffc28d1c272f84f5c559ca2af9e9dc7"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-officeoutlook",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "61c32cf788064c4ce04ef2e626455f07b9b7b298e5a6b64709175ec2b91a5df3"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-officepowerpoint",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a46fe79b70635207423934bce26ab92d10b208e994ff2a90ee6eead64ae444d6"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-officeword",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5d7d40b35921b4091eab36b2910dab7207b22f11f5b9ecf3e0346167baae8bf0"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-onedrive",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "0fede95e8c6e45bdbcf68be8b7fa0e16a0e9d6cf20bf0365c4c91512d8a5f7e1"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-openai",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "dc9d8ade7ae6face2fd2e9f3889dfbe17ba35b096dd26037509f8b05189ac9a2"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-opencloudflare",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f5e7a5cab76c8ba17515ea2fdee43e350591577a6eaf14cf511821f7b16cc8c3"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-oracle",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ff87746ec787f7766a7a4895e95a06d7840237f2229fd5fc097319e30c0edd8a"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-orchestrator-framework",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "433d7ad7763f212b3ecedebc88a1b248d1bfaec33c478c5297166a97490e1719"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-outlook365",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "2770d9f25e0efb50f82d2b739e2b1972ab3f823aad2ca99c65213539b8a1a821"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-pdf",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "42ea28bc5a130db0177068e0e3fb28c0318d6dba2e15acb450d7eb928e7bb32d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-pdf2img",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "647158ecd3b9472a8e52649744d17867fe231a7032752046c5243c554d428971"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-pdf2word",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "7c14e8443a6246496ff727df31e8ac4c689b047d6277244dbb78b83add8fd54a"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-pdf2xlsx",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ffaa83d7ea0f2bc8aae74f1360155997b8d15f5a02fa7b522fff1b35f51cffee"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-personaltelegram",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6ede29c68bfaef03d0129300dbb3ee5eadb60b31ac449bc75f17b4579da32575"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-pgp",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "53ae5857f9f4bf0a01253a13d09076d818c829baa2deb378d4eeb26ec8071088"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-pipefy",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ffda207e4099ace33f5357c0837c0aadc216b026f5cc9b82a2ebf13eb5ffff60"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-pivottableexcel",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b55eeca9a037a388c6ad59bfeee93afab2abf3ad531225d0f0dd64408e20e46f"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-playwright",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c0eaa39b386d097590858f17657da45ac5283678fe4c7810528a9ea3c3b2a14d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-postgresql",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "4b28e225e8a77626e87f0a26bd73a151ea63b162ddb4ad89552774aa61b7fe94"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-printer",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "70e937054f86c2c457f7009953b67a279c583cca7143cabf217d554e9ccd64b9"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-printout",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "7d53bcaba43a8ee1d2fca16ef1acc9b4ad83638600db22efad069b60eb19876d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-probeforms",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5a3741af9d6f98ca65cb40237167cdc5baa53604bb2967883a21fad4920ba8fb"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-process-manager",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "03b9fae7542d105f360d0ae803a2794904d9a802312b86c0d69268d7a83cb78b"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-qrreadcreate",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "55033ed4855bb9756bd8d610bb85ad3ae5ad77e87c8c2f2bc4c5b31fb4dffe93"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-radar",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a0a68cd28fad53140f52d51181e5ece86494d15151072965cd319f76c705a13f"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-rapidapi",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "4d3d55bd04cbbdf4a12c93d3c22f5cbd3679f7a65009cd51d9b382a660a82120"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-readxml",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "940c2db9b5469576f73cd848220be6dc7e2b4fa4dc85ef5a89e29de79d4ec6b4"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-recognition",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a2105b14d349a3b78088456e89f3986ed062bf4c5573568fdaf38dc2e56f44fa"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-regex",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "3ec957a7cbcd6a9fbbbd5e2ae97531e87ee4b3c8fd57b0639adee775a82dbdb5"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-rocketlog",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "228b2f408063be56e521b851a7a835dd93582f4bab905250c399a8f093e92f8a"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-rutchileno",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c34188cfe9122d55fa61fd7d809c818eca1fca83f26d321c823a7ebf5ff5c156"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-salesforce",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "acbb22cbded67b540d52721e27d72df710a3e55903b030e9ca3cb69fa418d91b"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-sap-rfc",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e1112354d0aa02e89f2d0ca603d719287531711b7c754e5473ec8de027718df4"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-sapb1",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c7fe6d571bd182996dc7ee81b7c3cf6bb907b1ca5914acf29ab9706590d4c875"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-sapobjetos",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b32eb89c36b5e442d14ef5c35882d8f9dd03d6e58615295df91e041df52cfc60"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-saturnstudio",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "61a705fb0b4d158b33cb748c2a70405990045f7a2bd5201806bb0331642a5dcb"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-schedule",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a6688516cc7ad60943639a177aecd0f937bab9b825927e2440ad075925318ac9"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-screenlocked",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f4d5ad455343318422a7f6cc2e5aa3b59361fce29a2545e52768a2245fb4f491"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-screenrecorder",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b9e227cfe00904026e2a9b0633aae3ca343ae7bee565b115b4cc7b9e6905dcd0"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-scriptsadvanced",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "896cd206d7d96817b2017144121467dfbb9921e279bb9c25f8ccc3b495b69b2c"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-setvars",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f955602697fbc430685a9480a337827ff80d820e36681271c07e9644c2ff5d58"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-sftp",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b93f85889feddafa563e7c205d5fc6074d0d11870e89ced9a434b6caa31891ea"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-slack",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "2732d611c124c7641e22a9302d13fbc10bc9e0ad904125672c22d6b597775611"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-soapwebservices",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a75600d613663b146af4cc05e6ba6b9dd06624f2b36ac4ba370c8acd46299b25"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-splitpdfmerge",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f7192ae3dd6b460d19b817f39e1ab8f672cc835db74d069b6f42303d41b5defa"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-spreadsheet",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "80b4e6420fc9404c2f6280fdb77f75882d709aa3b68117972eebafc83d65c73a"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-sqlite",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "eae042425e61041b99c2001b60d5beeb00192d1e0e5f9f22b6f1baae25980ad5"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-sqlserver",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "62ead48bd0a1f3b3814b78c9bb3eee44dc6e5c5a2a38f05a5fb4f866dbb51b84"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-ssh-connection",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "cc625abf61535e0c4bd2057bf09c973f1e76fe0911b2c296f3a45d1459d961bf"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-stopframework",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "19e8278485f822afa45e85198851111ab5b790b3448afef6a7767adf1271ef3d"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-strings",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "1b28eb358c9f9e80c54248209c195dae117f7c45bae6032aeab096f2ab4f26c7"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-stripe",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "0fc585c3575414ad4715f2e5bacaa3b610009d582b1efc427cb82a1ce5c9294f"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-stt-ibm",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d80758e1e225c09f9ea00aa362f64d3468d2ce74843bdc87b68617fc4be468fd"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-studio",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "d4856e6b4bb34a48d36519ad18a6ec4ff4ed9a7fd1e93ff80cf3b35177f60c32"
+        },
+        {
+          "path": "references/python.md",
+          "sha256": "d7332e0fd8d28dc65ebfaf20e1cbabfc86ad889b24346434000a8c188ff9821d"
+        },
+        {
+          "path": "references/studio.md",
+          "sha256": "73697c54cbfeb578bb15663679b7e7711f7ea880cf9d36e09d03b28ed173eabb"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "e2a393c02d570cae79bc32b47b4d8e3b3d806da58dad9251bb6d0718aa373f64"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-system-plus",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6a789bd3affe8bfb0c3ecc7405661b9d54f5866989002c8cdea44f02d2aecde3"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-systemadvanced",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "0e0804f61622d975b88b89b510b0c6c4a12bd5bde727d73e1d571ab018520eb8"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-telegram",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "850f71d079da3dc1312151dfb47b857d46cd690d43bcc2ca44b8b04140a71eab"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-telescope",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "eed22a050276e935536b3cdb00c2f9474c48ed44e27eca627f68b598c9e9bd0e"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-telnet",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b1efb8589f912bc04a8825ce0438d1d6bd1b360704bcd1db59169008e4cd779a"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-terminal-emulator",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "acdbd74acb9279504d451ced8ba8d365aa14251de4a7a788d72e64098476bc1e"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-text2pdf",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "43c618c476d3476982b11a56c7e2cdc027ac15e47f0a5ef89060d0bdc5a252d9"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-textcontrol",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c9c939262d1a39a22d9a59083f485b1ba76126dd2308f5bef3b67a8eeb178a8b"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-tgz-files",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c4508fbafd236ce6c222bc5fe682114a25ba3f6891040ea5facdb1ea9cb9dbcb"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-tomtom",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "aea4b9640a15e8cd1eafe37b773bf727bbce38f7bc617d8684be7ba3bd586030"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-twilio",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "acb9371f246310458308c24e414b6c219930a75f929bf197b7ec3005d4d20e51"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-twitter",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e7378fe8f19c7308bb903b8ef371ad7b043f0c5855b9ae25f07da9a5b9704df6"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-unrar",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a56b025aa69065649fccccc49650c9b01ce662306e7e11bdfeec78278b0a9b7e"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-virtualization",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "9f741629d4ee61ca590886cc86e0c73aafa506fd32ab035533fb0878f2fe53d1"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-voicegpt",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "cc632965aac52bf1cc9b513bb053808a52559700a6f0b7d9e06fbd7d1972037a"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-voximplant",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "68904e459519a2fbfb4493cb7442045bc26e19f644f0c811cadc908316252745"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-wait",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "040a474b9598e6a1bb55c32b7368ff43f13a588502c5f7ccf3fe1b83223da001"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-webhook",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "39769fc57e72e9b098a0711fc1de1796ac11149571081314e9d1f643c3093b66"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-webpro",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f754e6eaf49178dc85c9f65e87a31da96867fe0428dad2196207d18360e681a7"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-whatsappbusiness",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "504d86d101d7599a002899055779e1ac05281828db5aa133896a8179b940b671"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-winauto",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "65ba454d56a195bed019b202055d777001855d333a7982c2fd05a7a7d3296c72"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-windows",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "4fd36326f9d18277f9d78e03e2de630ca638db5839ebe348fbf99101665ecd73"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-windowscontrol",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "62ed915b36cfdc374f039ae5d1464a5fd232303ec1d7bd6982f2cb8a4cb582b6"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-windowscredentialmanager",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "76cabfcc625c672068858d0e4565cc472aaa868ac2a382ed87ec6f0c6f07ca55"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-xml",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8c725de0d54203c0a716c20dac4117991edc456976843804bb4d634990763766"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-xperience",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5439d00da679844760d13173d9d94337a2a962397e1d048dd2353af37ab7b7fa"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-yamlreader",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "37cf3994df6f38574064c332dfa82b8dc613ab11bb2b8bc8246196c0c1a1b3f5"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-yt-dlp",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c579aa2041016d9fe419beb2a1685cb8096d83f261162fa954d5fbb0b4e8f68f"
+        }
+      ]
+    },
+    {
+      "name": "rocketbot-zipper",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "aa3ec41c1ea691cfe23f80b38f0a44de842b94a19e4feb6a36f2b08653018864"
+        }
+      ]
+    },
+    {
+      "name": "saturn-rocketbot",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "cee904c328fc569cf9f29bd7b6bc060b8fbe89dceafb306b45442aae4196a53d"
+        }
+      ]
+    },
+    {
+      "name": "tratamento-de-excecoes",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5544de4de0712ba32bfa79b7561e389625af08d0dcb6fddb11c9b3aaa7c2d1a3"
+        }
+      ]
+    }
+  ]
+}
