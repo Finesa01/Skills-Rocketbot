@@ -30,7 +30,7 @@ def update_manifest():
             raise ValueError("Invalid skill name: " + name)
         files = []
         source_files = []
-        for path in sorted(folder.rglob("*")):
+        for path in sorted(folder.rglob("*"), key=lambda item: item.relative_to(folder).as_posix()):
             if path.is_symlink() or (hasattr(path, "is_junction") and path.is_junction()):
                 raise ValueError("Linked paths are not distributable: " + str(path))
             if path.is_file():
@@ -67,7 +67,7 @@ def build():
     included = [ROOT / name for name in (
         "README.md", "CATALOG.md", "ATTRIBUTION.md", "manifest.json", "sources.json")]
     for folder, suffixes in (("skills", None), ("scripts", {".py"}), ("tests", {".py"})):
-        for path in sorted((ROOT / folder).rglob("*")):
+        for path in sorted((ROOT / folder).rglob("*"), key=lambda item: item.relative_to(ROOT).as_posix()):
             if path.is_file() and "__pycache__" not in path.parts:
                 if suffixes is None or path.suffix in suffixes:
                     included.append(path)
@@ -78,7 +78,7 @@ def build():
     out.mkdir(exist_ok=True)
     target = out / ("rocketbot-skills-" + VERSION + ".zip")
     with zipfile.ZipFile(target, "w", compression=zipfile.ZIP_DEFLATED) as archive:
-        for path in sorted(included):
+        for path in sorted(included, key=lambda item: item.relative_to(ROOT).as_posix()):
             member = "rocketbot-skills/" + path.relative_to(ROOT).as_posix()
             info = zipfile.ZipInfo(member, date_time=(2026, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED

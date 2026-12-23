@@ -58,6 +58,7 @@ class DistributionTests(unittest.TestCase):
             run(package / "scripts" / "build.py")
             self.assertEqual(first_digest, hashlib.sha256(archive.read_bytes()).hexdigest())
             with zipfile.ZipFile(archive) as zipped:
+                self.assertEqual(sorted(zipped.namelist()), zipped.namelist())
                 zipped.extractall(temporary / "moved")
             moved = temporary / "moved" / "rocketbot-skills"
             installer = moved / "scripts" / "install.py"
