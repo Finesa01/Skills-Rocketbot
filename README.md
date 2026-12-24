@@ -8,7 +8,7 @@ Las skills aportan instrucciones al agente. Para crear, consultar o ejecutar rob
 
 Requisitos: Python 3.9 o posterior y Codex. El instalador usa únicamente la biblioteca estándar de Python; no descarga dependencias ni ejecuta el contenido de las skills.
 
-Extrae el paquete o abre su carpeta dentro del repositorio y ejecuta desde ella:
+Descarga `rocketbot-skills-1.0.0.zip` desde la [versión v1.0.0](https://github.com/Finesa01/Skills-Rocketbot/releases/tag/v1.0.0), extrae el paquete y abre una terminal en la carpeta `rocketbot-skills`. Ejecuta desde ella:
 
 ```powershell
 python scripts/install.py --check
@@ -16,16 +16,16 @@ python scripts/install.py --dry-run
 python scripts/install.py
 ```
 
-Para obtener esta integración directamente desde GitHub:
+Para obtener la colección desde la rama principal de GitHub:
 
 ```powershell
-git clone --branch codex/rocketbot-skills-distribution https://github.com/Finesa01/Skills-Rocketbot.git
+git clone https://github.com/Finesa01/Skills-Rocketbot.git
 cd Skills-Rocketbot
 python scripts/install.py --check
 python scripts/install.py
 ```
 
-Cuando la integración se fusione en `main`, se podrá clonar la rama predeterminada omitiendo `--branch codex/rocketbot-skills-distribution`.
+Para una instalación fijada a esta versión, añade `--branch v1.0.0` al comando de clonación.
 
 En un sistema donde Python se llama `python3`, reemplaza `python` por `python3`.
 
@@ -115,5 +115,9 @@ python scripts/build.py
 El último comando genera `dist/rocketbot-skills-1.0.0.zip`. El ZIP contiene el paquete y su instalador, por lo que el destinatario puede extraerlo e instalarlo sin disponer del ZIP original ni de una copia de la instalación del autor. Comparte el archivo generado o la revisión del repositorio que lo contiene junto con sus avisos de procedencia.
 
 El workflow [Validate and package skills](https://github.com/Finesa01/Skills-Rocketbot/actions) ejecuta la validación, las pruebas y la construcción del ZIP en Windows y Linux con Python 3.9 y 3.13. Cuando finaliza correctamente, adjunta `rocketbot-skills` como artefacto de esa ejecución en GitHub Actions. La configuración usa las acciones oficiales [checkout](https://github.com/actions/checkout), [setup-python](https://github.com/actions/setup-python) y [upload-artifact](https://github.com/actions/upload-artifact).
+
+Tras un cambio integrado en `main`, y solo cuando pasan todas las pruebas, el job `release` publica la versión indicada en `manifest.json` junto con el ZIP y su checksum. Utiliza [GitHub CLI](https://cli.github.com/manual/gh_release_create) y el token temporal del workflow; únicamente ese job tiene permiso de escritura. Una versión ya publicada se conserva. Si existe un borrador incompleto o una etiqueta sin publicación, el job se detiene para que se revise.
+
+Para publicar una nueva versión, actualiza `VERSION` en `scripts/build.py`, regenera el manifiesto con `--update-manifest`, actualiza los ejemplos de versión de esta guía y las notas en `.github/RELEASE_NOTES.md`, y lleva el cambio a `main` mediante un PR. No se publican versiones desde ramas de trabajo ni desde ejecuciones de pull requests.
 
 Los hashes comprueban consistencia con el manifiesto; no constituyen una firma del publicador. El instalador no necesita ni recopila credenciales. Las pruebas deben utilizar directorios temporales, nunca la carpeta personal de skills.
