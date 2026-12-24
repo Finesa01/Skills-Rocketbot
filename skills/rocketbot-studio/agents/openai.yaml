@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rocketbot Studio"
+  short_description: "Crea y depura robots RPA en Rocketbot Studio"
+  default_prompt: "Usa $rocketbot-studio para crear o depurar mi robot de Rocketbot Studio y comprobar sus resultados."

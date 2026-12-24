@@ -1,0 +1,42 @@
+name: Validate and package skills
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.9', '3.13']
+        exclude:
+          - os: ubuntu-latest
+            python: '3.9'
+        include:
+          # Python 3.9 binaries are available for Ubuntu 24.04, not 26.04.
+          - os: ubuntu-24.04
+            python: '3.9'
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Validate the complete skill collection
+        run: python scripts/install.py --check
+      - name: Test installation in isolated directories
+        run: python -m unittest discover -s tests -v
+      - name: Build the distributable ZIP
+        run: python scripts/build.py
+      - uses: actions/upload-artifact@v7
+        if: matrix.os == 'ubuntu-latest' && matrix.python == '3.13'
+        with:
+          name: rocketbot-skills
+          path: dist/rocketbot-skills-*
+          if-no-files-found: error
